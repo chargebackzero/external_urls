@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+lxml
+aiohttp
+playwright
+python-dotenv
+pymongo
+tldextract
+pydantic
